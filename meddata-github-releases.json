@@ -1,0 +1,10 @@
+{
+  "IDRID": {
+    "url": "https://github.com/invio-code/meddata/releases/download/v.10/idrid_256_13groups.zip",
+    "sha256": "934c4554e861f5a5ef07a0613b236a702c7a297fd71af34ffb39a0062b6068ca"
+  },
+  "ISIC": {
+    "url": "https://github.com/invio-code/meddata/releases/download/v.10/isic2017_256_13groups.zip",
+    "sha256": "feefe4eae28761f8a14c322f93bfd6b73ff73807624f83727194f5c4990b2f59"
+  }
+}
